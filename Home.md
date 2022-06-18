@@ -4,4 +4,4 @@
 
 현재는 아래의 게임 공략집이 제공됩니다.
 
-* 원숭이섬의 비밀 2 (리척의 복수)
+* [원숭이섬의 비밀 2 (리척의 복수)](https://github.com/british-choi/ScummVM-Kor-Trs/wiki/monkey2)
